@@ -1,0 +1,64 @@
+2025-03-25 10:06:52,098 - INFO - This should appear in result.log
+2025-03-25 10:07:05,341 - INFO - === Restaurant Recommendation System Log ===
+2025-03-25 10:07:05,341 - INFO - Timestamp: 2025-03-25 10:07:05.341476
+
+2025-03-25 10:07:05,341 - INFO - User Input:
+2025-03-25 10:07:05,341 - INFO - - Preferred Cuisines: Italian
+2025-03-25 10:07:05,341 - INFO - - Price Range: 3
+2025-03-25 10:07:05,341 - INFO - - Minimum Aggregate Rating: 4.2
+2025-03-25 10:07:05,341 - INFO - - Table Booking Required: 1
+2025-03-25 10:07:05,341 - INFO - - Online Delivery Required: 1
+
+2025-03-25 10:07:05,380 - INFO - Recommended Restaurants:
+
+2025-03-25 10:07:05,381 - INFO - 567. Restaurant Name: Pizza Di Rocco
+2025-03-25 10:07:05,381 - INFO -    City: Abu Dhabi
+2025-03-25 10:07:05,381 - INFO -    Cuisines: Italian, Pizza
+2025-03-25 10:07:05,381 - INFO -    Price range: 3
+2025-03-25 10:07:05,381 - INFO -    Aggregate rating: 4.4
+2025-03-25 10:07:05,381 - INFO -    Has Table booking: 1
+2025-03-25 10:07:05,381 - INFO -    Has Online delivery: 1
+2025-03-25 10:07:05,381 - INFO -    Average Cost for two: 150
+2025-03-25 10:07:05,381 - INFO -    Currency: Emirati Diram(AED)
+
+2025-03-25 10:07:05,382 - INFO - 818. Restaurant Name: L'amandier
+2025-03-25 10:07:05,382 - INFO -    City: Chennai
+2025-03-25 10:07:05,382 - INFO -    Cuisines: European, Cafe, Italian
+2025-03-25 10:07:05,382 - INFO -    Price range: 3
+2025-03-25 10:07:05,382 - INFO -    Aggregate rating: 4.3
+2025-03-25 10:07:05,382 - INFO -    Has Table booking: 1
+2025-03-25 10:07:05,382 - INFO -    Has Online delivery: 1
+2025-03-25 10:07:05,382 - INFO -    Average Cost for two: 1200
+2025-03-25 10:07:05,382 - INFO -    Currency: Indian Rupees(Rs.)
+
+2025-03-25 10:07:05,382 - INFO - 2636. Restaurant Name: Diggin
+2025-03-25 10:07:05,383 - INFO -    City: New Delhi
+2025-03-25 10:07:05,383 - INFO -    Cuisines: Italian, Continental, Cafe
+2025-03-25 10:07:05,383 - INFO -    Price range: 3
+2025-03-25 10:07:05,383 - INFO -    Aggregate rating: 4.2
+2025-03-25 10:07:05,383 - INFO -    Has Table booking: 1
+2025-03-25 10:07:05,383 - INFO -    Has Online delivery: 1
+2025-03-25 10:07:05,383 - INFO -    Average Cost for two: 1400
+2025-03-25 10:07:05,383 - INFO -    Currency: Indian Rupees(Rs.)
+
+2025-03-25 10:07:05,383 - INFO - 2484. Restaurant Name: The Fusion Kitchen
+2025-03-25 10:07:05,383 - INFO -    City: Mumbai
+2025-03-25 10:07:05,383 - INFO -    Cuisines: North Indian, Italian, Chinese, Mexican
+2025-03-25 10:07:05,383 - INFO -    Price range: 3
+2025-03-25 10:07:05,383 - INFO -    Aggregate rating: 4.7
+2025-03-25 10:07:05,383 - INFO -    Has Table booking: 1
+2025-03-25 10:07:05,383 - INFO -    Has Online delivery: 1
+2025-03-25 10:07:05,384 - INFO -    Average Cost for two: 1000
+2025-03-25 10:07:05,384 - INFO -    Currency: Indian Rupees(Rs.)
+
+2025-03-25 10:07:05,384 - INFO - 6703. Restaurant Name: Caf�� Foreground
+2025-03-25 10:07:05,384 - INFO -    City: New Delhi
+2025-03-25 10:07:05,384 - INFO -    Cuisines: Cafe, Asian, Italian, North Indian
+2025-03-25 10:07:05,384 - INFO -    Price range: 3
+2025-03-25 10:07:05,384 - INFO -    Aggregate rating: 4.2
+2025-03-25 10:07:05,384 - INFO -    Has Table booking: 1
+2025-03-25 10:07:05,384 - INFO -    Has Online delivery: 1
+2025-03-25 10:07:05,384 - INFO -    Average Cost for two: 1500
+2025-03-25 10:07:05,384 - INFO -    Currency: Indian Rupees(Rs.)
+
+2025-03-25 10:07:05,384 - INFO - === End of Recommendations ===
